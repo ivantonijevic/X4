@@ -37,8 +37,6 @@ Matrica::~Matrica() {
 
 // Operator dodele
 Matrica& Matrica::operator=(const Matrica& other) {
-    if (this == &other) // provera samododele
-        return *this;
 
     // Oslobađanje stare memorije
     for (int i = 0; i < n; i++)
@@ -155,3 +153,4 @@ Matrica Matrica::kroneker(const Matrica& b) const {
 
     return rez;
 }
+
